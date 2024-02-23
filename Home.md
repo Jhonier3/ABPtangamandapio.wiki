@@ -1,10 +1,11 @@
 Welcome to the tangamandapio wiki!
 
+# **Integrantes:**
 
--Jhonier Patiño: Lider
+-Jhonier Patiño: _Lider_
 
--geimar Carvajal: Redactador
+-Wbeirmar Carvajal: _Redactador_
 
--Yeferson Lodoño: Programador
+-Yeferson Lodoño: _Programador_
 
--Yonna Mirabal:Diseñadora
+-Yonna Mirabal: _Diseñadora_
