@@ -3,7 +3,7 @@ Welcome to the tangamandapio wiki!
 
 -Jhonier Patiño: Lider
 
--Wbeimar Carvajal: Redactador
+-geimar Carvajal: Redactador
 
 -Yeferson Lodoño: Programador
 
