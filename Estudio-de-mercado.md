@@ -1,0 +1,1 @@
+poner lo que se puso en la clase de estadística 
